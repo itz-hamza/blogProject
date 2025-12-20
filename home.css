@@ -4,7 +4,7 @@
     justify-content:flex-start;
     align-items: center;
     margin-top: 2%;
-    /* border: 2px solid white; */
+    border: 2px solid white;
 }
 
 .navList{
@@ -13,7 +13,7 @@
     width: 40%;
     justify-content: space-between;
     padding: 0;
-    /* border: 2px solid white; */
+    border: 2px solid white;
 }
 
 ul.navList li{
@@ -25,6 +25,7 @@ ul.navList li{
 a{
     text-decoration: none;
     color: white;
+    font-size: large;
 }
 
 .description{
@@ -34,11 +35,17 @@ a{
     display: flex;
     flex-direction: column;
     justify-content: flex-start;
-    /* border: 2px solid white; */
+    border: 2px solid white;
     width: 50%;
 }
 
 h1{
     color: white;
+}
+
+.blogList{
+    margin-top: 2%;
+    width: 50%;
+    border: 2px solid white;
 }
 
